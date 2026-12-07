@@ -1,4 +1,4 @@
-# Zhejiang RSV BASS-CE Modelling Pipeline (`final_code`)
+# Zhejiang RSV Vaccination Modelling
 
 Modular R + Stan implementation of the Bayesian age-structured SEIRS counterfactual evaluation (BASS-CE) framework for RSV immunisation strategies in Zhejiang Province, China.
 
