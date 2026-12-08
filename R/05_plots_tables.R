@@ -1,7 +1,7 @@
 # Module 05: Publication and diagnostic figure generation (decoupled from model signature).
 # Supports configurable font family (cfg$fig_font_family) and panel label style (cfg$panel_label_style).
 
-make_panel_label <- function(index, style = "upper") {
+make_panel_label <- function(index, style = "lower_paren") {
   if (identical(style, "lower_paren")) {
     paste0(letters[index], ")")
   } else if (identical(style, "lower")) {
@@ -14,7 +14,7 @@ make_panel_label <- function(index, style = "upper") {
 make_paper_theme <- function(cfg, base_size = 15) {
   ggplot2::theme_classic(base_size = base_size, base_family = cfg$fig_font_family) +
     ggplot2::theme(
-      plot.title      = ggplot2::element_text(size = 18, face = "bold", margin = ggplot2::margin(b = 3)),
+      plot.title      = ggplot2::element_text(size = 15, face = "bold", margin = ggplot2::margin(b = 3)),
       axis.title      = ggplot2::element_text(size = 14),
       axis.text       = ggplot2::element_text(size = 13, colour = "black"),
       axis.title.x    = ggplot2::element_text(margin = ggplot2::margin(t = 5)),
@@ -615,7 +615,7 @@ plot_main_fig4_economic_sensitivity <- function(paper_bundle, cfg) {
       axis.text.x  = ggplot2::element_text(angle = 45, hjust = 1, size = 12),
       axis.text.y  = ggplot2::element_blank(),
       axis.ticks.y = ggplot2::element_blank(),
-      plot.margin  = ggplot2::margin(3, 3, 3, 0)
+      plot.margin  = ggplot2::margin(3, 3, 3, 14)
     ) +
     ggplot2::labs(title = lbl(2L), x = "Scenario and sensitivity analyses", y = NULL)
 
@@ -651,7 +651,7 @@ plot_main_fig4_economic_sensitivity <- function(paper_bundle, cfg) {
     A = p_eff, B = p_rank, C = p_tornado,
     design = "AB\nC#", widths = c(3, 5), heights = c(1.1, 1)
   )
-  ggplot2::ggsave(file.path(cfg$paths$figs_main, "Figure_4.svg"), fig4, width = 14, height = 8.5)
+  ggplot2::ggsave(file.path(cfg$paths$figs_main, "Figure_4.svg"), fig4, width = 14.2, height = 8.5)
   invisible(fig4)
 }
 
