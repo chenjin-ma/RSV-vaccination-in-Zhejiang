@@ -93,7 +93,7 @@ load_config <- function(root_dir = ".") {
 
     # Decoupled plotting settings (changing these does not invalidate model caches)
     fig_font_family      = "sans",
-    panel_label_style    = "upper",   # "upper" (A, B, ...) or "lower_paren" (a), b), ...)
+    panel_label_style    = "lower_paren",  # npj Vaccines panel labels
     export_audit_figures = FALSE
   )
 }
