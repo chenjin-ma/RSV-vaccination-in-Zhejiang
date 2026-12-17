@@ -1,8 +1,21 @@
-# Zhejiang RSV Vaccination Modelling
+# Zhejiang RSV BASS-CE Modelling Pipeline (`final_code`)
 
 Modular R + Stan implementation of the Bayesian age-structured SEIRS counterfactual evaluation (BASS-CE) framework for RSV immunisation strategies in Zhejiang Province, China.
 
 ---
+
+## Figure numbering in the manuscript
+
+Figure 1 is the model schematic supplied separately with the manuscript. The four plots use the following filenames in the R workflow.
+
+| Manuscript | R output | Content |
+| --- | --- | --- |
+| Figure 2 | `Figure_1.svg` | Calibration and epidemiological characteristics |
+| Figure 3 | `Figure_2.svg` | Age-specific health outcomes |
+| Figure 4 | `Figure_3.svg` | Programme doses needed to avert one event |
+| Figure 5 | `Figure_4.svg` | Costs per dose, rankings and sensitivity analyses |
+
+Supplementary Figures 1–7 in Additional file 1 correspond to `Supplementary_Figure_1.svg` through `Supplementary_Figure_7.svg`. The supplementary document provides extra right margin for the last axis label of Supplementary Figure 7.
 
 ## 1. Directory Structure
 
